@@ -5,7 +5,6 @@ on:
   push:
     branches:
       - main
-      - fmd_api-2.0.4
   schedule:
     - cron: '0 4 * * *'
 
