@@ -5,7 +5,6 @@ on:
   push:
     branches:
       - main
-      - fmd_api-2.0.4
   schedule:
     - cron: '0 3 * * *'
 
@@ -21,7 +20,6 @@ jobs:
         uses: hacs/action@main
         with:
           category: integration
-          ignore: brands
 
       - name: Archive HACS report (if present)
         if: always()

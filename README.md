@@ -83,9 +83,11 @@ Before installing this integration, you need:
 
 ## Installation
 
+<!-- ha-marketplace:exclude-start -->
+
 ### HACS Installation (Recommended)
 
-You can install via the HACS Default store (once approved), or add as a Custom Repository today.
+Install from the Marketplace (built into Home Assistant since 2026.11) or via HACS on older versions — FMD ships in the default catalog. A custom-repository install also works today.
 
 #### HACS (Default Store)
 1. Open HACS in Home Assistant
@@ -107,6 +109,8 @@ You can install via the HACS Default store (once approved), or add as a Custom R
 
 1.  Copy the `custom_components/fmd` directory to your Home Assistant `custom_components` directory.
 2.  Restart Home Assistant.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
