@@ -30,8 +30,8 @@ Tests are located in the `tests/` directory and cover:
 - Sensor platform (`test_sensor.py`)
 
 ## GitHub Actions
-Tests run automatically on every push via `.github/workflows/tests.yml`. The workflow tests against Python 3.11 and 3.12 on Ubuntu Linux.
+Tests run automatically on every push via `.github/workflows/tests.yml`. The workflow tests against Python 3.13 on Ubuntu Linux.
 
 ## Coverage Goals
-- Target: 90%+ code coverage for Home Assistant Core submission
+- Target: 90%+ code coverage
 - View coverage report: `htmlcov/index.html` after running tests
