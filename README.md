@@ -71,13 +71,13 @@ This integration provides **22 entities** to control your Android device:
 - Battery-conscious location source selection
 - GPS only, Cell only, or Last Known options
 
-<!-- Screenshots: uncomment when captured (mock/test device data only - no real names or locations).
 ## Screenshots
 
-![FMD device page in Home Assistant](docs/images/device-page.png)
-![Live map card](docs/images/map-card.png)
-![Configuration flow](docs/images/config-flow.png)
--->
+| FMD device page | Configuration flow |
+|---|---|
+| ![FMD device page in Home Assistant](docs/images/device-page.png) | ![FMD configuration flow](docs/images/config-flow.png) |
+
+Captured from a Home Assistant 2026.11 dev instance against a mock FMD server — demo data only, no real devices or locations.
 
 ## Prerequisites
 
