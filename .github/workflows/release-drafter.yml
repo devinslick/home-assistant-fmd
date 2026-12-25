@@ -1,11 +1,13 @@
 name: Release Drafter
 
 on:
+  # Draft updates run on push to main only. The pull_request_target trigger was
+  # removed: GitHub startup-failed it on every PR since 2026-12-04 (persisting
+  # through the release-drafter v8 bump in #59), and PR-triggered autolabeling
+  # is not used in this repo's flow.
   push:
     branches:
       - main
-  pull_request_target:
-    types: [opened, reopened, synchronize]
 
 permissions:
   contents: read
